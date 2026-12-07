@@ -45,6 +45,19 @@ Transformo incertidumbre técnica en activos auditables y soluciones de impacto 
 
 ---
 
+## 🌐 Proyectos en vivo (GitHub Pages)
+
+| Proyecto | Stack | Descripción | Demo |
+|---|---|---|---|
+| **Portafolio & CV** | TypeScript / Next.js | Portafolio interactivo de arquitectura de IA, ontologías, grafos de conocimiento y casos de estudio. | [Ver en vivo](https://christopherorea.github.io/mycv/) |
+| **GameDeck Hub** | JavaScript / PWA / NFC | Catálogo phygital sin backend que convierte bibliotecas de videojuegos en tarjetas NFC NTAG215 3D. | [Ver en vivo](https://christopherorea.github.io/gamedeck-app/) |
+| **Latam IA MCP Client** | TypeScript / React | Cliente web y extensión de Chrome para conectar servidores MCP y LLMs. | [Ver en vivo](https://christopherorea.github.io/Latam-IA-MCP-client/) |
+| **Ábaco Suanpan (Álgebra Lineal)** | TypeScript | Simulador interactivo del ábaco chino 2/5 para resolver sistemas lineales 2×2 y 3×3 (método Fangcheng). | [Ver en vivo](https://christopherorea.github.io/Algebra-lineal-abaco/) |
+| **LAU — Local Agentic Utility** | TypeScript / Next.js | Plataforma financiera agentica orientada a privacidad y optimización de portafolios. | [Ver en vivo](https://christopherorea.github.io/lau-join-now/) |
+| **Novela Gráfica con IA** | Python / Jupyter | Experimento de narrativa gráfica asistida por IA con salida interactiva web. | [Ver en vivo](https://christopherorea.github.io/prueba_novela_grafica/) |
+
+---
+
 <details>
 <summary>✨ Resumen ejecutivo (clic para expandir)</summary>
 
