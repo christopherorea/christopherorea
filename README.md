@@ -36,12 +36,14 @@ Transformo incertidumbre técnica en activos auditables y soluciones de impacto 
 
 ## 📈 Impacto medible
 
-| Métrica | Resultado |
-|---------|-----------|
-| Latencia | −96% |
-| Costos operativos | −99% |
-| Ontologías | 0% error humano |
-| Retorno anual | ~20% |
+| Métrica | Resultado | Contexto |
+|---------|-----------|----------|
+| **Latencia de consulta** | **−96%** (`~248ms → ~9ms`) | Plataforma de Knowledge Graph EPC en producción |
+| **Costo por transacción / proyecto** | **−99%** (`$6.8M → $0.02`) y **$0 en tokens** | Motor ontológico determinista (80% ejecución en grafo) |
+| **Time-to-Production en ontologías** | **>100×** (meses → horas) | Marco autónomo con 100% cobertura y 0% alucinaciones |
+| **Confiabilidad de pipelines** | **1,138 pruebas verdes** | Baseline cero defectos con desarrollo guiado por pruebas |
+| **Recuperación de señal en auditoría** | **6.2×** (`R² 4.83% → 29.80%`) | Auditoría estadística y control de confusores (`+12.5 pts` en CV) |
+| **Escalamiento de equipos IA** | **6 semanas** de onboarding | Modelo operativo CoE + Academia neuroinclusiva |
 
 ---
 
